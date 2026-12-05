@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:1a0b2e,50:6d28d9,100:ec4899&text=Gabriela&fontColor=ffffff&fontSize=70&fontAlignY=38&desc=Software%20Developer%20in%20Progress&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:1a0b2e,50:6d28d9,100:ec4899&text=Gabriela&fontColor=ffffff&fontSize=70&fontAlignY=38&desc=Desenvolvedora%20de%20Software%20em%20Progresso&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 <a href="https://github.com/heavengabi">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=C084FC&center=true&vCenter=true&width=620&lines=T%C3%A9cnica+em+Desenvolvimento+de+Sistemas;React+%C2%B7+React+Native+%C2%B7+Node.js;Transformando+ideias+em+aplica%C3%A7%C3%B5es;Sempre+aprendendo%2C+sempre+construindo" alt="Typing SVG" />
 </a>
@@ -90,7 +90,6 @@ sempre buscando escrever um código melhor do que o anterior.
 <h2 align="center">✦ GitHub em números ✦</h2>
 
 <div align="center">
-
 
 <br/>
 
